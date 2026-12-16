@@ -1,3 +1,4 @@
-v2.1 — Payment Integration / PRELAUNCH
-Upload index.html, banner.webp, poster.webp, favicon.png, social-preview.jpg, qr-code.png to repository root.
-Payment integration is disabled; no widget request or public payment link is rendered. Before release obtain provider and legal clearance, update all six languages of prelaunch status and FAQ, then enable and test paymentIntegration.enabled. Counters are not live. QR original was supplied by user; white border added for scanning.
+Operation Vice City v3.0
+Upload all website files to the GitHub Pages repository root.
+Payment integration remains disabled (enabled:false).
+Existing artwork retained from v2.2.
